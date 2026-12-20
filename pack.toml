@@ -1,0 +1,11 @@
+name = "Create: Atomic Orbit"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "800307d1429d4deb12a0a88a093dab869e550fa418a0bd03c8dfedccdbc62e11"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
