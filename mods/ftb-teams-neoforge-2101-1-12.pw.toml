@@ -1,0 +1,8 @@
+name = "ftb-teams-neoforge-2101.1.12"
+filename = "ftb-teams-neoforge-2101.1.12.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/ftb-teams-neoforge-2101.1.12.jar"
+hash-format = "sha1"
+hash = "9c831fbbbccf2178827c3ccf278b2f2a0ce57306"

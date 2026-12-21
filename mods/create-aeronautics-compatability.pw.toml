@@ -1,0 +1,13 @@
+name = "Create Aeronautics: Compatibility"
+filename = "aeronauticscompat-1.1.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/aLVC5usA/versions/j10zlI9h/aeronauticscompat-1.1.3.jar"
+hash-format = "sha1"
+hash = "4d1aea2d6e27705e284d4603aa3422d84464e406"
+
+[update]
+[update.modrinth]
+mod-id = "aLVC5usA"
+version = "j10zlI9h"

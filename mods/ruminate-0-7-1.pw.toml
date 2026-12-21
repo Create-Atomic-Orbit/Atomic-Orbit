@@ -1,0 +1,8 @@
+name = "ruminate-0.7.1"
+filename = "ruminate-0.7.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/ruminate-0.7.1.jar"
+hash-format = "sha1"
+hash = "ba0eb992acf8a3314e1248ce1e4dfeac8e42a354"

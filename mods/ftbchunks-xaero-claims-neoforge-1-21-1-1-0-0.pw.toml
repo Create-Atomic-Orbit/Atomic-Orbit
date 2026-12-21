@@ -1,0 +1,8 @@
+name = "ftbchunks-xaero-claims-neoforge-1.21.1-1.0.0"
+filename = "ftbchunks-xaero-claims-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/ftbchunks-xaero-claims-neoforge-1.21.1-1.0.0.jar"
+hash-format = "sha1"
+hash = "c5520bee5d81ca46f0e3a753719bdeeddc013e09"

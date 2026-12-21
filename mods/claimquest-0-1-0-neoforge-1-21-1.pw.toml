@@ -1,0 +1,8 @@
+name = "claimquest-0.1.0+neoforge-1.21.1"
+filename = "claimquest-0.1.0+neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/claimquest-0.1.0%2Bneoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "d785c639daac75c60482356794790d0fec4784d3"

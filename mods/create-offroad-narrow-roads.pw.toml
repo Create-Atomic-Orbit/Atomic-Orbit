@@ -1,0 +1,13 @@
+name = "Create Offroad: Narrow Roads"
+filename = "offroadstepup-0.5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SFV6RPwE/versions/aaIULYZb/offroadstepup-0.5.1.jar"
+hash-format = "sha1"
+hash = "7c1933962a57de032010a437ec76dfd565901541"
+
+[update]
+[update.modrinth]
+mod-id = "SFV6RPwE"
+version = "aaIULYZb"

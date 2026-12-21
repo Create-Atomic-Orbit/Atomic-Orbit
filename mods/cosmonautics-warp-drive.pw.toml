@@ -1,0 +1,13 @@
+name = "Cosmonautics: Warp Drive"
+filename = "cosmowarp-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hS575ieU/versions/Kp77Auro/cosmowarp-1.1.0.jar"
+hash-format = "sha1"
+hash = "30e5660250f1315bacd48781c05faffedc296c3d"
+
+[update]
+[update.modrinth]
+mod-id = "hS575ieU"
+version = "Kp77Auro"

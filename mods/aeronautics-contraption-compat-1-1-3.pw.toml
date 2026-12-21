@@ -1,0 +1,8 @@
+name = "aeronautics-contraption-compat-1.1.3"
+filename = "aeronautics-contraption-compat-1.1.3.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/aeronautics-contraption-compat-1.1.3.jar"
+hash-format = "sha1"
+hash = "58a43ec7aff261553aa67e0198b2695aa819eaf7"

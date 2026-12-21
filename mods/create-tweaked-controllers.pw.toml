@@ -1,0 +1,13 @@
+name = "Create: Tweaked Controllers"
+filename = "create_tweaked_controllers-1.21.1-1.2.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/H6bJ8Ju4/versions/csCe2v7f/create_tweaked_controllers-1.21.1-1.2.7.jar"
+hash-format = "sha1"
+hash = "6358da213d0eff982c3431a8d004a3e912f7957a"
+
+[update]
+[update.modrinth]
+mod-id = "H6bJ8Ju4"
+version = "csCe2v7f"

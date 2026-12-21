@@ -1,0 +1,13 @@
+name = "Create: Tracks"
+filename = "tracks-neoforge-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iPv9VoMI/versions/V4hhNZeU/tracks-neoforge-1.21.1-1.0.1.jar"
+hash-format = "sha1"
+hash = "cccd208606d7ac33f483e1e8a237092712a1a2c0"
+
+[update]
+[update.modrinth]
+mod-id = "iPv9VoMI"
+version = "V4hhNZeU"

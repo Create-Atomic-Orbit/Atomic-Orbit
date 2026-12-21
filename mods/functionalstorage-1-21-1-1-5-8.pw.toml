@@ -1,0 +1,8 @@
+name = "functionalstorage-1.21.1-1.5.8"
+filename = "functionalstorage-1.21.1-1.5.8.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/functionalstorage-1.21.1-1.5.8.jar"
+hash-format = "sha1"
+hash = "f5978bb49b71e94d7063502c0fad0202ebbefbcc"

@@ -1,0 +1,8 @@
+name = "Fury_Compatibility_1.8_neoforge-1.21.1"
+filename = "Fury_Compatibility_1.8_neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/Fury_Compatibility_1.8_neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "00fb864ff3a0230b3a7d268c8a651e4efa463df4"

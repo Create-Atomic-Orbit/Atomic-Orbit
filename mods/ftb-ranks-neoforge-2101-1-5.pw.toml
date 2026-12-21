@@ -1,0 +1,8 @@
+name = "ftb-ranks-neoforge-2101.1.5"
+filename = "ftb-ranks-neoforge-2101.1.5.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/ftb-ranks-neoforge-2101.1.5.jar"
+hash-format = "sha1"
+hash = "04fc76654d3818e658e35b597a056265b09920c2"

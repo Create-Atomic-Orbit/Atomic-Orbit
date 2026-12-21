@@ -1,0 +1,13 @@
+name = "Create: Bits 'n' Bobs"
+filename = "bits_n_bobs-2.3.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/T8bvmqVZ/versions/g9Lmjjc5/bits_n_bobs-2.3.5.jar"
+hash-format = "sha1"
+hash = "50119ba6849f2b165ab692ab312dbe4867444ac0"
+
+[update]
+[update.modrinth]
+mod-id = "T8bvmqVZ"
+version = "g9Lmjjc5"

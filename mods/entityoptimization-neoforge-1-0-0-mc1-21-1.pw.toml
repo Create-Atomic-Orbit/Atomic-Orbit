@@ -1,0 +1,8 @@
+name = "EntityOptimization-neoforge-1.0.0-mc1.21.1"
+filename = "EntityOptimization-neoforge-1.0.0-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/EntityOptimization-neoforge-1.0.0-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "f49cf26ff1eab77a1fbee4179a53477bb22594d7"

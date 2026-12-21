@@ -1,0 +1,13 @@
+name = "Create: Radars"
+filename = "create_radar-5.1.3-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BLu2Yqfq/versions/ayKJWhGv/create_radar-5.1.3-1.21.1.jar"
+hash-format = "sha1"
+hash = "97223db64a0521016b4e906be02dc919cb60019e"
+
+[update]
+[update.modrinth]
+mod-id = "BLu2Yqfq"
+version = "ayKJWhGv"

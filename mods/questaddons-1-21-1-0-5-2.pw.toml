@@ -1,0 +1,8 @@
+name = "questaddons-1.21.1-0.5.2"
+filename = "questaddons-1.21.1-0.5.2.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/questaddons-1.21.1-0.5.2.jar"
+hash-format = "sha1"
+hash = "1bdfd4d678fdbf77c04834040922a1e3c3e556d2"

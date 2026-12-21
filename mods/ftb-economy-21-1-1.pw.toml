@@ -1,0 +1,8 @@
+name = "ftb-economy-21.1.1"
+filename = "ftb-economy-21.1.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/ftb-economy-21.1.1.jar"
+hash-format = "sha1"
+hash = "d04a2c6d73c3e665640cb055d5a69ed59bce250f"

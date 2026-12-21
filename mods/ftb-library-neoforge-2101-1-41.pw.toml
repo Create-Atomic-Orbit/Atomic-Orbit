@@ -1,0 +1,8 @@
+name = "ftb-library-neoforge-2101.1.41"
+filename = "ftb-library-neoforge-2101.1.41.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/ftb-library-neoforge-2101.1.41.jar"
+hash-format = "sha1"
+hash = "74f01c5288fa370996e18260597b46ec58bc4c55"

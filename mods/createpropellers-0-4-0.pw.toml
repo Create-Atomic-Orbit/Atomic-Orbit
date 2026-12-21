@@ -1,0 +1,8 @@
+name = "createpropellers-0.4.0"
+filename = "createpropellers-0.4.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/createpropellers-0.4.0.jar"
+hash-format = "sha1"
+hash = "dc69aba62b958f2fd8606808ebf861d9efc2ffaa"

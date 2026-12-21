@@ -1,0 +1,8 @@
+name = "create_simulated_thrusters-1.21.1-NeoForge-1.1.1"
+filename = "create_simulated_thrusters-1.21.1-NeoForge-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/create_simulated_thrusters-1.21.1-NeoForge-1.1.1.jar"
+hash-format = "sha1"
+hash = "e8f480fa206e2f958b7fc6a04841ffde09d06ac7"

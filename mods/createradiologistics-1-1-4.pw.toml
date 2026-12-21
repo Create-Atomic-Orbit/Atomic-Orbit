@@ -1,0 +1,8 @@
+name = "CreateRadiologistics-1.1.4"
+filename = "CreateRadiologistics-1.1.4.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/CreateRadiologistics-1.1.4.jar"
+hash-format = "sha1"
+hash = "b6b4137c5594d0d9101bd8f099a9ceaad30ea59c"

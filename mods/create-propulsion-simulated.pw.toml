@@ -1,0 +1,13 @@
+name = "Create Propulsion: Simulated"
+filename = "createpropulsion-2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ApkoHNO9/versions/wejNGLcX/createpropulsion-2.1.jar"
+hash-format = "sha1"
+hash = "102e89bb34be37f7e856d8f27903bcb67d08dc8e"
+
+[update]
+[update.modrinth]
+mod-id = "ApkoHNO9"
+version = "wejNGLcX"

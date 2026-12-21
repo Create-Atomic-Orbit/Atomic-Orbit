@@ -1,0 +1,8 @@
+name = "create_interdimensional-0.1.2"
+filename = "create_interdimensional-0.1.2.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/create_interdimensional-0.1.2.jar"
+hash-format = "sha1"
+hash = "1c4e9208787c1f6d60d52cee37674c2f92aba7e3"

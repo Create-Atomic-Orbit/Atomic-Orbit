@@ -1,0 +1,13 @@
+name = "Create - Xaero's map"
+filename = "sablexaeromaps-1.21.1-1.4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hqI03twF/versions/x8eDZf7t/sablexaeromaps-1.21.1-1.4.2.jar"
+hash-format = "sha1"
+hash = "1a8f809b7346448f9825db4d387a1e4a1439e243"
+
+[update]
+[update.modrinth]
+mod-id = "hqI03twF"
+version = "x8eDZf7t"

@@ -1,0 +1,8 @@
+name = "ftb-essentials-neoforge-2101.1.10"
+filename = "ftb-essentials-neoforge-2101.1.10.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/ftb-essentials-neoforge-2101.1.10.jar"
+hash-format = "sha1"
+hash = "fa7b3d1b06c0285dcbe8e53a27d44cd7f8d15726"

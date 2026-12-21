@@ -1,0 +1,8 @@
+name = "corpse-waypoints-1.2.0-neoforge-1.21.1"
+filename = "corpse-waypoints-1.2.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/corpse-waypoints-1.2.0-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "e741e7c0b1a943fdca861e5395354e9e7f3f9387"

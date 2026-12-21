@@ -1,0 +1,8 @@
+name = "legworks-1.0.0+mc1.21.1"
+filename = "legworks-1.0.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/legworks-1.0.0%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "c07375631bc05c3779600839db9359bd15cb20f4"

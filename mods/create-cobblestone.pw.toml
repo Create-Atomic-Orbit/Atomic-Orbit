@@ -1,0 +1,13 @@
+name = "Create Cobblestone"
+filename = "createcobblestone-1.5.1+neoforge-1.21.1-160.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ihpnEd80/versions/yJiZnWZD/createcobblestone-1.5.1%2Bneoforge-1.21.1-160.jar"
+hash-format = "sha1"
+hash = "b8c4bb988a38a733258ff7c882c873f07df4aaa1"
+
+[update]
+[update.modrinth]
+mod-id = "ihpnEd80"
+version = "yJiZnWZD"

@@ -1,0 +1,8 @@
+name = "planetary_expansion-1.0.5.1"
+filename = "planetary_expansion-1.0.5.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/planetary_expansion-1.0.5.1.jar"
+hash-format = "sha1"
+hash = "7e17ca94ab41f8330b8733657301982f5ad95cb0"

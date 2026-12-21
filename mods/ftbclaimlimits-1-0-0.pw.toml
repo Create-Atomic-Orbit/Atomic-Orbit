@@ -1,0 +1,8 @@
+name = "ftbclaimlimits-1.0.0"
+filename = "ftbclaimlimits-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/ftbclaimlimits-1.0.0.jar"
+hash-format = "sha1"
+hash = "d71c8564327f5c648fceec9262dd5b9eba1c6adf"

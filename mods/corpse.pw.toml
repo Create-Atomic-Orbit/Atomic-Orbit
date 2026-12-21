@@ -1,0 +1,13 @@
+name = "Corpse"
+filename = "corpse-neoforge-1.21.1-1.1.22.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WrpuIfhw/versions/SElnDbg1/corpse-neoforge-1.21.1-1.1.22.jar"
+hash-format = "sha1"
+hash = "0d73e082e4d5c0f185aa8030bcefb68c259d1107"
+
+[update]
+[update.modrinth]
+mod-id = "WrpuIfhw"
+version = "SElnDbg1"

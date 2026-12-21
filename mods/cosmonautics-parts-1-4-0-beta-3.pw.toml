@@ -1,0 +1,8 @@
+name = "cosmonautics-parts-1.4.0-beta.3"
+filename = "cosmonautics-parts-1.4.0-beta.3.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/cosmonautics-parts-1.4.0-beta.3.jar"
+hash-format = "sha1"
+hash = "4dd0a8a9f45c074669a580a36584035cd912395e"

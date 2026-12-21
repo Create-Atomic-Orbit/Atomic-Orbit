@@ -1,0 +1,13 @@
+name = "Cloth Config API"
+filename = "cloth-config-15.0.166-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar"
+hash-format = "sha1"
+hash = "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28"
+
+[update]
+[update.modrinth]
+mod-id = "9s6osm5g"
+version = "hKRoaPL6"

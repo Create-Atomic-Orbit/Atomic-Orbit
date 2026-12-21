@@ -1,0 +1,13 @@
+name = "Create Stuff 'N Additions"
+filename = "create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/aq9qUUQG/versions/jsZVY2a0/create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar"
+hash-format = "sha1"
+hash = "20b78216fcc33c0b3e7fc4b572c7d3c0cb07a26c"
+
+[update]
+[update.modrinth]
+mod-id = "aq9qUUQG"
+version = "jsZVY2a0"

@@ -1,0 +1,13 @@
+name = "Anvian's Lib"
+filename = "anvianslib-neoforge-1.21-1.4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PuTjrq4T/versions/XjDQpd47/anvianslib-neoforge-1.21-1.4.2.jar"
+hash-format = "sha1"
+hash = "b955b065375dd6486138aed28c8442b7495f1c4f"
+
+[update]
+[update.modrinth]
+mod-id = "PuTjrq4T"
+version = "XjDQpd47"

@@ -1,0 +1,13 @@
+name = "Create Kart"
+filename = "create_kart-3.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uIWvOIUD/versions/CN4BTPIj/create_kart-3.1.0-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "4d3d3f6aee344fbcd581f98a83baf2110ae4f421"
+
+[update]
+[update.modrinth]
+mod-id = "uIWvOIUD"
+version = "CN4BTPIj"

@@ -1,0 +1,8 @@
+name = "ftb-quests-neoforge-2101.1.41"
+filename = "ftb-quests-neoforge-2101.1.41.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/ftb-quests-neoforge-2101.1.41.jar"
+hash-format = "sha1"
+hash = "775d2baf1de8005db76b89dc88c8de566f535729"

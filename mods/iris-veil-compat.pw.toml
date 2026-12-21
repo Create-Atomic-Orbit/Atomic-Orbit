@@ -1,0 +1,13 @@
+name = "Iris Veil Compat"
+filename = "irisveil-0.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/owQyCHo4/versions/5vFVK52d/irisveil-0.3.0.jar"
+hash-format = "sha1"
+hash = "246f6c6dbd4fc9d3c1def54e0a090c7cbd1a83a7"
+
+[update]
+[update.modrinth]
+mod-id = "owQyCHo4"
+version = "5vFVK52d"

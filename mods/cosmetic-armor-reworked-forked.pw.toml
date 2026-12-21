@@ -1,0 +1,13 @@
+name = "Cosmetic Armor Reworked Forked"
+filename = "cosmeticarmorreworkedforked-neoforge-1.21.1-0.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6cpT8CUC/versions/U6kExSSz/cosmeticarmorreworkedforked-neoforge-1.21.1-0.0.4.jar"
+hash-format = "sha1"
+hash = "4f090e6cd4e43d003b1b0518f8f8d6ee30f3363a"
+
+[update]
+[update.modrinth]
+mod-id = "6cpT8CUC"
+version = "U6kExSSz"

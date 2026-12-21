@@ -1,0 +1,8 @@
+name = "jadeftbclaims-0.2.1+neoforge.1.21.1"
+filename = "jadeftbclaims-0.2.1+neoforge.1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/jadeftbclaims-0.2.1%2Bneoforge.1.21.1.jar"
+hash-format = "sha1"
+hash = "7386aff033006d0a1ab55c560d6c1d4be5616917"
