@@ -1,0 +1,13 @@
+name = "FTB Economy"
+filename = "ftb-economy-21.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d04a2c6d73c3e665640cb055d5a69ed59bce250f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10132129
+project-id = 1860700
