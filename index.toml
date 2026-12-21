@@ -5,26 +5,6 @@ file = "config/packupdater.properties"
 hash = "db7df7b29c024d4dadbfc1b3ee9461909484adc194178e7b9337bbb2ebca077b"
 
 [[files]]
-file = "mods/aero-propeller-addon-1-21-1-1-0-0.pw.toml"
-hash = "8031043870211c0687bb6bd58c4dd52ef9078cad0bae30282b40623105ac8c4d"
-metafile = true
-
-[[files]]
-file = "mods/aeroclaims-ftb-1-21-1-0-0-2.pw.toml"
-hash = "8f535fe64a1a4f7162d68de931bd630020f21c5a79ca5b64c5ad69d492ddbd47"
-metafile = true
-
-[[files]]
-file = "mods/aeronautics-contraption-compat-1-1-3.pw.toml"
-hash = "d355f7877a656571c64f3964498ddf95371712b49d0ae903ab39e2f0d91432ff"
-metafile = true
-
-[[files]]
-file = "mods/aeroworks-1-5-0.pw.toml"
-hash = "408e6a61798f426f4693cc9cc8c4293439f35c0d1f8754b2334f2734dcfe9aa0"
-metafile = true
-
-[[files]]
 file = "mods/anvians-lib.pw.toml"
 hash = "988ddf1b06f69cda06e556f346f17e3f87b2345eccade821842e89647e4dec2b"
 metafile = true
@@ -36,17 +16,12 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "eacdfd43ae87c91d5dd7915f3a396f52301e43dca0dbd6cb1fb1cabfd4d93f59"
+hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
 metafile = true
 
 [[files]]
 file = "mods/azimuth-api.pw.toml"
 hash = "e08413985fed71e4e4ef4aa785bf4a1ebce2dc81c07570840f406d49c0739765"
-metafile = true
-
-[[files]]
-file = "mods/azimuth-neoforge-1-21-1-1-0-0.pw.toml"
-hash = "e98b9f52615f3619048745de52b32f566062fdd2d93886443da1451ae3fe3930"
 metafile = true
 
 [[files]]
@@ -62,16 +37,6 @@ metafile = true
 [[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "de8a16f92b207d6ea0bbbb0a03944cf657aa932b32dc3b56e4afcbf142aaec46"
-metafile = true
-
-[[files]]
-file = "mods/buyingchunks-1-2-1.pw.toml"
-hash = "ef61a844a2e6667bff6ae2d3948bdee1880ac6162a38821ba9c2a0c3a867ceb1"
-metafile = true
-
-[[files]]
-file = "mods/claimquest-0-1-0-neoforge-1-21-1.pw.toml"
-hash = "7fb4f086218c39e7a9fe45a1ba8b53a667c98b41c10c26bd6cc21a51cb39e979"
 metafile = true
 
 [[files]]
@@ -95,11 +60,6 @@ hash = "c82ca2da884eb9658e342bf0cba3b91f8417bb6260bb5a8b131b360416078e90"
 metafile = true
 
 [[files]]
-file = "mods/corpse-waypoints-1-2-0-neoforge-1-21-1.pw.toml"
-hash = "16deb5f8020a09090780c1bb0c3723425f077d12bef7bf819002f555b41a157b"
-metafile = true
-
-[[files]]
 file = "mods/corpse.pw.toml"
 hash = "92ee029786a04495b0f70735b380581c2336dadea480d807bfe56a8457244855"
 metafile = true
@@ -112,11 +72,6 @@ metafile = true
 [[files]]
 file = "mods/cosmonautics-deep-air.pw.toml"
 hash = "e42829fe2cae91958b5eac228099df84d258d043605482b72a4f82f864eda9bb"
-metafile = true
-
-[[files]]
-file = "mods/cosmonautics-parts-1-4-0-beta-3.pw.toml"
-hash = "354b8021fbcf85392754e32eda9e59b5083430f47508a1d9bf6a4d743110fbf6"
 metafile = true
 
 [[files]]
@@ -215,11 +170,6 @@ hash = "6a46173aaf776fcc2591c641066ae8c41110d290eadee3898d25695417c0ecb5"
 metafile = true
 
 [[files]]
-file = "mods/create-interdimensional-0-1-2.pw.toml"
-hash = "d8efd8dc6f1c019e7b9cfee608249c8c65afa3929b708422da2c1e59b2e1d290"
-metafile = true
-
-[[files]]
 file = "mods/create-offroad-narrow-roads.pw.toml"
 hash = "f57199c2cd599762acf489148b994b36fced69af22d0d3c92560f5ee4eb1b5e3"
 metafile = true
@@ -235,18 +185,8 @@ hash = "66b149321934a020ccb39db67c7ab73f1e58e6aa0583764488b7f047c30a4ece"
 metafile = true
 
 [[files]]
-file = "mods/create-simulated-thrusters-1-21-1-neoforge-1-1-1.pw.toml"
-hash = "10b6268f06a17b67d78cc474c774e8da094f443d5fa02921d60bfd0c791b7b9b"
-metafile = true
-
-[[files]]
 file = "mods/create-stuff-additions.pw.toml"
 hash = "966a55e247a4cbc2b233b6daae13979e9962c8905875676ac11d88ee849bacf4"
-metafile = true
-
-[[files]]
-file = "mods/create-thermodynamics-1-0-0.pw.toml"
-hash = "83d9eb8825f24e07c934eb726b65f367337fa57bb0978ac89b7a4d302878f922"
 metafile = true
 
 [[files]]
@@ -280,23 +220,8 @@ hash = "d00db8c265113e1e058692b67006dcbc436efcf82154e23371259c2cc017d7cf"
 metafile = true
 
 [[files]]
-file = "mods/createpropellers-0-4-0.pw.toml"
-hash = "0ef560e5f91cd89bcef79275a81cd9622cd38ee8d17db4f158da07f25fa43d04"
-metafile = true
-
-[[files]]
-file = "mods/createradiologistics-1-1-4.pw.toml"
-hash = "864d5192b54fa11b15f61ff2157fa45c8294ef647d5e001f2e540da00bfa9897"
-metafile = true
-
-[[files]]
 file = "mods/curios.pw.toml"
 hash = "16bf41d6a7ace6109326df0b296c37b27b7a70d338af5d81a8d411be2e10225c"
-metafile = true
-
-[[files]]
-file = "mods/entityoptimization-neoforge-1-0-0-mc1-21-1.pw.toml"
-hash = "2622a53068dd282d053590946eada66f296c860f4caf94b020eae25e03ddc6bb"
 metafile = true
 
 [[files]]
@@ -310,63 +235,48 @@ hash = "66cebcf946ddbee0c87ef58f61ab34fba55992e1bdc89c81d71b9b8adb8de3dc"
 metafile = true
 
 [[files]]
-file = "mods/forgified-fabric-api-0-116-15-2-3-6-1-21-1.pw.toml"
-hash = "3764260f350e7b884f46e858a9085cf82d6ed4d050e8a96129dfd8634fd4ff82"
+file = "mods/forgified-fabric-api.pw.toml"
+hash = "f47dd1d4183be4788913c741f48620094c89bc8b556852d15ca48818a9f0a17d"
 metafile = true
 
 [[files]]
-file = "mods/ftb-chunks-neoforge-2101-1-25.pw.toml"
-hash = "df6b67db8f0827f0b7d8e3c9705caccc0ebea0edce1a67cfe729bb81d427153e"
+file = "mods/ftb-chunks-forge.pw.toml"
+hash = "fb08c651a13d41fc8512e6cddff76ff5acc06aa8bf453930c769cdfabadf1242"
 metafile = true
 
 [[files]]
-file = "mods/ftb-economy-21-1-1.pw.toml"
-hash = "498949c04ac43f026bd304b1266362d3eeb2c26c4114b6dbea59a9863ecf0e7e"
+file = "mods/ftb-economy.pw.toml"
+hash = "44d55db13cdd8e3d6f8af1510bbcb778d2648be0a449c8c3bc128e12301b5280"
 metafile = true
 
 [[files]]
-file = "mods/ftb-essentials-neoforge-2101-1-10.pw.toml"
-hash = "93509eef543d00dd836301f45fceac31f03e172909beed4ccc3449a6b974c58a"
+file = "mods/ftb-essentials.pw.toml"
+hash = "6fa984dc1b5905ae909b417ed1cd92d6b536ba4832ed8c8d95aa9d424ad789df"
 metafile = true
 
 [[files]]
-file = "mods/ftb-library-neoforge-2101-1-41.pw.toml"
-hash = "23f8ebdbdbcefc8a17e1f6f236d8469e884804c91b851f573df8159e1b8a9768"
+file = "mods/ftb-library-forge.pw.toml"
+hash = "7b6106fe1b2d49a4ef126c49bdc59259734ff6f0c69911aac9c45f6c1c86c4f1"
 metafile = true
 
 [[files]]
-file = "mods/ftb-quests-neoforge-2101-1-41.pw.toml"
-hash = "c188809c4d30699de5840e5ec34612deab9517174e704ce89c5f85065bf0a4f0"
+file = "mods/ftb-quests-forge.pw.toml"
+hash = "6abc4e7eed08c05e2d63f2edbc9c47fd7c2acd2fd968e03019d0e4f40f554e76"
 metafile = true
 
 [[files]]
-file = "mods/ftb-ranks-neoforge-2101-1-5.pw.toml"
-hash = "4bcaef882ab2d633aec06189d60932c6f082b77dc5289da2969ad7e833505269"
+file = "mods/ftb-ranks-forge.pw.toml"
+hash = "f860732e050a8a317084ab8b23410a48c29d17f7e00fe8d7d31f11242fc6986d"
 metafile = true
 
 [[files]]
-file = "mods/ftb-teams-neoforge-2101-1-12.pw.toml"
-hash = "cea8c50e470e1cc47a71da1c95ddfd441e701a5252f061de255bf8a6a9b51e38"
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
 metafile = true
 
 [[files]]
-file = "mods/ftbchunks-xaero-claims-neoforge-1-21-1-1-0-0.pw.toml"
-hash = "84c6670e22f3c25b198254472143379c4c59e1343911f1ee348b18f61c0383e8"
-metafile = true
-
-[[files]]
-file = "mods/ftbclaimlimits-1-0-0.pw.toml"
-hash = "1299a4d03e1a959eca6e1797bee5277829bab388f8befc8c1a084269e438b35d"
-metafile = true
-
-[[files]]
-file = "mods/functionalstorage-1-21-1-1-5-8.pw.toml"
-hash = "1a479f95349173c9b23792ce627f366222fa0d89d6a36534ac4f9eea1bc5c93f"
-metafile = true
-
-[[files]]
-file = "mods/fury-compatibility-1-8-neoforge-1-21-1.pw.toml"
-hash = "904377dfb84d5382816736e89da9e8075f8281d42853afc0d27ffed4d0eb4738"
+file = "mods/functional-storage.pw.toml"
+hash = "55c21e0159f5509b84d1e1fa42c2e478a3600c43007ede829cad5839aaa1b8da"
 metafile = true
 
 [[files]]
@@ -400,18 +310,8 @@ hash = "b41e7109af31de676177eba9b868d1773f4dc7e1af03fd250c85e798286fce59"
 metafile = true
 
 [[files]]
-file = "mods/jadeftbclaims-0-2-1-neoforge-1-21-1.pw.toml"
-hash = "f5c250b1893c237208af3ec295f1362f068789d451a019336efeaf7a188aef7f"
-metafile = true
-
-[[files]]
 file = "mods/jei.pw.toml"
 hash = "5ef7c5732298033d11e5f28816fd6f831a7118255965f2929963ee17602c698f"
-metafile = true
-
-[[files]]
-file = "mods/justdirethings-1-5-7.pw.toml"
-hash = "0070de80283bf969a5b94ad914b59cf000ec032368b2fe11546c612c145644af"
 metafile = true
 
 [[files]]
@@ -427,11 +327,6 @@ metafile = true
 [[files]]
 file = "mods/kubejs.pw.toml"
 hash = "031e809b62d4d70a66be3e68ab7deeffba17027bb785c83b95c6dcfd4a4e6a8d"
-metafile = true
-
-[[files]]
-file = "mods/legworks-1-0-0-mc1-21-1.pw.toml"
-hash = "79995aaaf9b070de3aae2696493514fa6367a2b64002c4f25811d707cadb6c9c"
 metafile = true
 
 [[files]]
@@ -480,11 +375,6 @@ hash = "e1dc3f4c7cb2d6c76d84a4c0a86d2ef15a7c79ecf5c298cdcb6dc27bb5da98cd"
 metafile = true
 
 [[files]]
-file = "mods/planetary-expansion-1-0-5-1.pw.toml"
-hash = "cfd652ff71195eed753717f6d03f66fba5c60040b5974d4acea98da4d5e030e2"
-metafile = true
-
-[[files]]
 file = "mods/ponder-kjs.pw.toml"
 hash = "763ca3a7d927dfd1ece4d8cc2aedce1acf29614cf7d58b77234f8c748d5f7802"
 metafile = true
@@ -495,11 +385,6 @@ hash = "3a3c67b21ed8087a86c5ea4e59a7776c5eacaf9b675765fe1a0eeecf2638ae94"
 metafile = true
 
 [[files]]
-file = "mods/questaddons-1-21-1-0-5-2.pw.toml"
-hash = "7e17da417094edb282d7c1f09d4a3f1f546bdecc736c69c9d1331ff641188c10"
-metafile = true
-
-[[files]]
 file = "mods/rhino.pw.toml"
 hash = "2e8064e6ac6f707d6df65ee2738279ec31802ef70514584bb8c8a8ed2010f5f6"
 metafile = true
@@ -507,11 +392,6 @@ metafile = true
 [[files]]
 file = "mods/rpl.pw.toml"
 hash = "bc05c25b3ea4726eacc1b3db5db7f01b72e499d4c14da5abefc6661f0003af96"
-metafile = true
-
-[[files]]
-file = "mods/ruminate-0-7-1.pw.toml"
-hash = "40746b583dd78cebc48f0c11720c4944404b008ec40674d272dcdb5957a652b7"
 metafile = true
 
 [[files]]
@@ -530,18 +410,13 @@ hash = "9c15a8f6f426bb63b9977af0e0e77169bb6fbd8ad8beb4395eb083325c4b778d"
 metafile = true
 
 [[files]]
-file = "mods/sophisticatedbackpacks-1-21-1-3-26-27-2292.pw.toml"
-hash = "a92f57524b07a13b927e643b0f44409ba701b48910ef33dd46350763ae0384ab"
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "15ad2ded0f4396add5c0174129d8e6ce8660ceffda560b734a7bdd04ad102809"
 metafile = true
 
 [[files]]
-file = "mods/sophisticatedcore-1-21-1-1-5-49-2524.pw.toml"
-hash = "d313c7658d6e64b78227eb909d44dbb3f75203bb1fc5bc0285e56ab4017e1961"
-metafile = true
-
-[[files]]
-file = "mods/sta-0-7-1.pw.toml"
-hash = "02dbe078fa4c1a1167b4398279df2dca51411efed9ff247cc75a25b3e06a7236"
+file = "mods/sophisticated-core.pw.toml"
+hash = "1442b287d187ac321e4496348aae924eb199e02afdb5bbfe0949c56cca06dfd2"
 metafile = true
 
 [[files]]
@@ -561,7 +436,7 @@ metafile = true
 
 [[files]]
 file = "mods/titanium.pw.toml"
-hash = "b53bbf66b0c064b076705eaa01691d68579c334381df3181a9eb49350ca3f4ec"
+hash = "fdf9bff65f31ef5756146b0043bddca021e62fa973e1db1d4e2b722d2e8c4b68"
 metafile = true
 
 [[files]]
