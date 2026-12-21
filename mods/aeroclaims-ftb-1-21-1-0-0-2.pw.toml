@@ -1,8 +1,0 @@
-name = "aeroclaims_ftb-1.21.1-0.0.2"
-filename = "aeroclaims_ftb-1.21.1-0.0.2.jar"
-side = "both"
-
-[download]
-url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/aeroclaims_ftb-1.21.1-0.0.2.jar"
-hash-format = "sha1"
-hash = "786e6c1f1f784d71da2a4a8d81bb1b1ac880f191"
