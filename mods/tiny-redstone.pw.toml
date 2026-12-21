@@ -1,0 +1,13 @@
+name = "Tiny Redstone"
+filename = "tinyredstone-1.21.1-6.1.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ThvCqQMh/versions/WMiFY8q7/tinyredstone-1.21.1-6.1.6.jar"
+hash-format = "sha1"
+hash = "c78ec4ce697f97eccee41643030a239410965a3f"
+
+[update]
+[update.modrinth]
+mod-id = "ThvCqQMh"
+version = "WMiFY8q7"

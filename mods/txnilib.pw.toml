@@ -1,0 +1,13 @@
+name = "TxniLib"
+filename = "txnilib-2.1.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vBbPDuOs/versions/fqFbbxlH/txnilib-2.1.0%2B1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "5e1bf8d61cb1f7af8d13adda8913770066e7ae45"
+
+[update]
+[update.modrinth]
+mod-id = "vBbPDuOs"
+version = "fqFbbxlH"

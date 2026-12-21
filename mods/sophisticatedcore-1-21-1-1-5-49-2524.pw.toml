@@ -1,0 +1,8 @@
+name = "sophisticatedcore-1.21.1-1.5.49.2524"
+filename = "sophisticatedcore-1.21.1-1.5.49.2524.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/sophisticatedcore-1.21.1-1.5.49.2524.jar"
+hash-format = "sha1"
+hash = "a5797277d2a948d8f05bb5848b896fbc266cb7aa"

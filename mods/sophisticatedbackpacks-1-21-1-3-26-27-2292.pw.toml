@@ -1,0 +1,8 @@
+name = "sophisticatedbackpacks-1.21.1-3.26.27.2292"
+filename = "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
+hash-format = "sha1"
+hash = "d56a2867d3b3ab3823c23b2cbd1e26d123fb0bff"
