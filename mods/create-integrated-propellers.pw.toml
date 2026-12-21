@@ -1,0 +1,13 @@
+name = "Create: Integrated Propellers"
+filename = "aero_propeller_addon-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "00d61737f5ec4d6ec84022bc164727ff1537e72f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9688982
+project-id = 1815127

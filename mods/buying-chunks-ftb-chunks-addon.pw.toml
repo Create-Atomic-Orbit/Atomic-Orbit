@@ -1,0 +1,13 @@
+name = "Buying Chunks — FTB Chunks Addon"
+filename = "buyingchunks-1.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "54425f9a0c630a467758f00f7a9e06a3d7aa6a6d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8488010
+project-id = 1568020

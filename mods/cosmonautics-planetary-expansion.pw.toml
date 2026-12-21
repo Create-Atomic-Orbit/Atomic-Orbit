@@ -1,0 +1,13 @@
+name = "Cosmonautics: Planetary Expansion + Deep Seas Compat"
+filename = "planetary_expansion-1.0.5.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "449e4d9472925197462ca2aa81c2541185a6d392"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10320650
+project-id = 1801706
