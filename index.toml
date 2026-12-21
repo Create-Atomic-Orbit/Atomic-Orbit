@@ -5,6 +5,11 @@ file = "config/packupdater.properties"
 hash = "db7df7b29c024d4dadbfc1b3ee9461909484adc194178e7b9337bbb2ebca077b"
 
 [[files]]
+file = "mods/aeronautics-claims.pw.toml"
+hash = "631d4172a5c63832036ebd0561f9813863e60a79d49d2b8b1645f232b2028778"
+metafile = true
+
+[[files]]
 file = "mods/anvians-lib.pw.toml"
 hash = "988ddf1b06f69cda06e556f346f17e3f87b2345eccade821842e89647e4dec2b"
 metafile = true
@@ -37,6 +42,11 @@ metafile = true
 [[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "de8a16f92b207d6ea0bbbb0a03944cf657aa932b32dc3b56e4afcbf142aaec46"
+metafile = true
+
+[[files]]
+file = "mods/buying-chunks-ftb-chunks-addon.pw.toml"
+hash = "26b5466b122cccb253fe7523f433eea842ab71ee1a64df881a13aef3b654565b"
 metafile = true
 
 [[files]]
@@ -75,6 +85,11 @@ hash = "e42829fe2cae91958b5eac228099df84d258d043605482b72a4f82f864eda9bb"
 metafile = true
 
 [[files]]
+file = "mods/cosmonautics-planetary-expansion.pw.toml"
+hash = "18cb7b179b7f5cd0d5cd0f3d50978561b7e6768bfd2b18574533ce3153151d55"
+metafile = true
+
+[[files]]
 file = "mods/cosmonautics-warp-drive.pw.toml"
 hash = "f27b0d68f70df42d6d8cf24bc1111470908a9ecc3f5f8a6ce9a39e2f1f058e97"
 metafile = true
@@ -91,7 +106,12 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics.pw.toml"
-hash = "d951278b55061106e8aa6f27594809bccf43a6974c0a7aeefe5736f3de5d45d0"
+hash = "388f202e0ab2a2cc56eed792500ec92a3cdc651947203510455e8fc5cdd41569"
+metafile = true
+
+[[files]]
+file = "mods/create-aeroworks.pw.toml"
+hash = "5ddab0e915885b59d2dc2dc1dc0b232c3e70ea9bbe30dc76c47b217808306607"
 metafile = true
 
 [[files]]
@@ -140,8 +160,13 @@ hash = "006797937555437d8da48f25cf35f3ba075bb07b967e084538e4b31858991a66"
 metafile = true
 
 [[files]]
+file = "mods/create-cosmonautics.pw.toml"
+hash = "23b2ec6c8eb20c4f4b77b381a3099682256f11ae6c198552dad04a40f60c40f3"
+metafile = true
+
+[[files]]
 file = "mods/create-deep-seas.pw.toml"
-hash = "17fa5eb05c398ca4df3cf0fa017076d7af314fef544c25dfaaa5f0d73d5ba0b0"
+hash = "e64dfee39791ca0193760cc862a58a1d563317788d6e556e8c2c76fa1dcb3aae"
 metafile = true
 
 [[files]]
@@ -152,6 +177,11 @@ metafile = true
 [[files]]
 file = "mods/create-dragons-plus.pw.toml"
 hash = "fc30a99f02acac50ec9b29a5d17cea7cb28a1cbc69bf432e9813438472f63505"
+metafile = true
+
+[[files]]
+file = "mods/create-dreams-desires.pw.toml"
+hash = "21c83a2a79ec084cf15634b178ad86c078e21a08ac1183d4ae2c09200a06e031"
 metafile = true
 
 [[files]]
@@ -170,6 +200,16 @@ hash = "6a46173aaf776fcc2591c641066ae8c41110d290eadee3898d25695417c0ecb5"
 metafile = true
 
 [[files]]
+file = "mods/create-integrated-propellers.pw.toml"
+hash = "08c4208b86da801b248ebcc220bdf1305103de3c1a4d6f6eeff47f2b4e03839d"
+metafile = true
+
+[[files]]
+file = "mods/create-interdimensional-travel.pw.toml"
+hash = "89a2ec99ea330150c6beb1509514b1605e19f30cc26c59b3b49ad1948f8224b7"
+metafile = true
+
+[[files]]
 file = "mods/create-offroad-narrow-roads.pw.toml"
 hash = "f57199c2cd599762acf489148b994b36fced69af22d0d3c92560f5ee4eb1b5e3"
 metafile = true
@@ -182,6 +222,16 @@ metafile = true
 [[files]]
 file = "mods/create-radars.pw.toml"
 hash = "66b149321934a020ccb39db67c7ab73f1e58e6aa0583764488b7f047c30a4ece"
+metafile = true
+
+[[files]]
+file = "mods/create-radiologistics.pw.toml"
+hash = "cab3aa884dd1f786bc9f1bced6c1f74e4ed0a713fbed70a1f2c3db6bf8037763"
+metafile = true
+
+[[files]]
+file = "mods/create-split-the-atom.pw.toml"
+hash = "d0948a734be81a06172dba28e1be9903c3b7ea1c73a59455487da31c584e249b"
 metafile = true
 
 [[files]]
@@ -216,7 +266,7 @@ metafile = true
 
 [[files]]
 file = "mods/createnuclear.pw.toml"
-hash = "d00db8c265113e1e058692b67006dcbc436efcf82154e23371259c2cc017d7cf"
+hash = "8dcf61121613977f608e8cb6c961fba0866721efe44423faec08abda8b2a20f9"
 metafile = true
 
 [[files]]
@@ -315,6 +365,11 @@ hash = "5ef7c5732298033d11e5f28816fd6f831a7118255965f2929963ee17602c698f"
 metafile = true
 
 [[files]]
+file = "mods/just-dire-things.pw.toml"
+hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
+metafile = true
+
+[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "459ad35820154fa0af965f92f9e7f7198028e46c5484ca899bdbd267d2e4eef5"
 metafile = true
@@ -395,8 +450,13 @@ hash = "bc05c25b3ea4726eacc1b3db5db7f01b72e499d4c14da5abefc6661f0003af96"
 metafile = true
 
 [[files]]
+file = "mods/ruminate.pw.toml"
+hash = "3fd7f15935fca7757a1e3e9a54eb3a199800e9868b20fbb2918e1a454c05bf8c"
+metafile = true
+
+[[files]]
 file = "mods/sable.pw.toml"
-hash = "c0c23372fc0279f232a2490d213c55eeffb5c548f8a04d6b95c52ddef81e3fdb"
+hash = "425cddd169b9fc57a8e3d20883b7eec45a0c3b66c13f62ee5a5ff823ff66d5aa"
 metafile = true
 
 [[files]]
