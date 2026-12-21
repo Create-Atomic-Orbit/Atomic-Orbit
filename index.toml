@@ -1,13 +1,12 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/packupdater.properties"
-hash = "db7df7b29c024d4dadbfc1b3ee9461909484adc194178e7b9337bbb2ebca077b"
+file = "Create"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "mods/aeronautics-claims.pw.toml"
-hash = "631d4172a5c63832036ebd0561f9813863e60a79d49d2b8b1645f232b2028778"
-metafile = true
+file = "config/packupdater.properties"
+hash = "db7df7b29c024d4dadbfc1b3ee9461909484adc194178e7b9337bbb2ebca077b"
 
 [[files]]
 file = "mods/anvians-lib.pw.toml"
@@ -92,6 +91,11 @@ metafile = true
 [[files]]
 file = "mods/cosmonautics-warp-drive.pw.toml"
 hash = "f27b0d68f70df42d6d8cf24bc1111470908a9ecc3f5f8a6ce9a39e2f1f058e97"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-claims-ftb-fork.pw.toml"
+hash = "1b9371203e8ce44ba5f2d0fc386e4f0daa2eb95c1bd057ea9ec949a629970f0d"
 metafile = true
 
 [[files]]
