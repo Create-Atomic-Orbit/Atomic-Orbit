@@ -1,0 +1,13 @@
+name = "Ruminate"
+filename = "ruminate-0.7.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ba0eb992acf8a3314e1248ce1e4dfeac8e42a354"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10248201
+project-id = 1867567

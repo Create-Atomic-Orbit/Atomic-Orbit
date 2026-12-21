@@ -1,0 +1,13 @@
+name = "Create Cosmonautics"
+filename = "cosmonautics-26.12.310.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "859c70dd421563fbb894d405f559115da84448f4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10195088
+project-id = 1595491
