@@ -1,8 +1,0 @@
-name = "createenergycannons-forge-0.2"
-filename = "createenergycannons-forge-0.2.jar"
-side = "both"
-
-[download]
-url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/createenergycannons-forge-0.2.jar"
-hash-format = "sha1"
-hash = "4cb5db10c65cb25fe344aa09843df5866165843f"
