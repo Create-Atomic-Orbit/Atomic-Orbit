@@ -1,0 +1,8 @@
+name = "scope_laser-1.1.2"
+filename = "scope_laser-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Create-Atomic-Orbit/Atomic-Orbit/main/mods/scope_laser-1.1.2.jar"
+hash-format = "sha1"
+hash = "f0e9c2f90874c7f71fa6b46f405ea0c8985b62e6"
