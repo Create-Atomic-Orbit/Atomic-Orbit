@@ -264,6 +264,11 @@ hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
 metafile = true
 
 [[files]]
+file = "mods/createenergycannons-forge-0-2.pw.toml"
+hash = "e0d50db124775a146892a63b0c14dbb31489696df550ceb53501dd08bcf1080f"
+metafile = true
+
+[[files]]
 file = "mods/createkart.pw.toml"
 hash = "e068075d313cfd14f5659f57744b99d02743b62576d83d4dde3eea505b6b984a"
 metafile = true
@@ -461,6 +466,11 @@ metafile = true
 [[files]]
 file = "mods/sable.pw.toml"
 hash = "425cddd169b9fc57a8e3d20883b7eec45a0c3b66c13f62ee5a5ff823ff66d5aa"
+metafile = true
+
+[[files]]
+file = "mods/scope-laser-1-1-2.pw.toml"
+hash = "169e51b2e2537769337763767bf0ec25370cfdc3317a05aa2ee8a05ba4c73378"
 metafile = true
 
 [[files]]
