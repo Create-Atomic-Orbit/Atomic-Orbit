@@ -130,7 +130,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-big-cannons.pw.toml"
-hash = "bfed88fa0215f591a95820fc057a513593039b0d4010c3dbc800289feabf2ecd"
+hash = "b6ac94e91f766466186d350ed45a79fdcf7805f34d9170ccc8612ff47983a5f5"
 metafile = true
 
 [[files]]
@@ -264,11 +264,6 @@ hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
 metafile = true
 
 [[files]]
-file = "mods/createenergycannons-forge-0-2.pw.toml"
-hash = "e0d50db124775a146892a63b0c14dbb31489696df550ceb53501dd08bcf1080f"
-metafile = true
-
-[[files]]
 file = "mods/createkart.pw.toml"
 hash = "e068075d313cfd14f5659f57744b99d02743b62576d83d4dde3eea505b6b984a"
 metafile = true
@@ -379,6 +374,11 @@ hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
 metafile = true
 
 [[files]]
+file = "mods/justify-lasers.pw.toml"
+hash = "186cc7b77507a109d0abf4514fe635da3b66d4dd94fe19077daff2dac56f3eea"
+metafile = true
+
+[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "459ad35820154fa0af965f92f9e7f7198028e46c5484ca899bdbd267d2e4eef5"
 metafile = true
@@ -454,6 +454,11 @@ hash = "2e8064e6ac6f707d6df65ee2738279ec31802ef70514584bb8c8a8ed2010f5f6"
 metafile = true
 
 [[files]]
+file = "mods/ritchies-projectile-library.pw.toml"
+hash = "c62b51a8248d15e3cb63880ac123a92dd6a67973a1eafc4c4cb09f3f74481f78"
+metafile = true
+
+[[files]]
 file = "mods/rpl.pw.toml"
 hash = "bc05c25b3ea4726eacc1b3db5db7f01b72e499d4c14da5abefc6661f0003af96"
 metafile = true
@@ -466,11 +471,6 @@ metafile = true
 [[files]]
 file = "mods/sable.pw.toml"
 hash = "425cddd169b9fc57a8e3d20883b7eec45a0c3b66c13f62ee5a5ff823ff66d5aa"
-metafile = true
-
-[[files]]
-file = "mods/scope-laser-1-1-2.pw.toml"
-hash = "169e51b2e2537769337763767bf0ec25370cfdc3317a05aa2ee8a05ba4c73378"
 metafile = true
 
 [[files]]
