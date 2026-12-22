@@ -1,0 +1,13 @@
+name = "Justify Lasers"
+filename = "JustifyLasers-neoforge-1.21.1-2.0.0-alpha.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5689f46314b5010fcbdf5faae4198d8899eb59f2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8854232
+project-id = 1682978
